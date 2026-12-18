@@ -1,26 +1,27 @@
 # International Chess Association (ICA)
 
-The International Chess Association is an independent project for recording chess results and publishing an ICA player rating list.
+The International Chess Association is an independent project for recording chess results and publishing ICA player ratings and rankings.
 
 ## Current status
 
 The repository currently contains the first static website prototype. It is a frontend foundation, not yet a live rating service.
 
-### Principles established so far
+## Principles established so far
 
-- Players begin **unrated**.
-- A player with no completed games has **no rating**.
-- Players must meet ICA qualification requirements before appearing as rated players in the rankings.
-- Existing ratings from Chess.com, Lichess, FIDE, or other organisations are not imported.
-- ICA ratings will be based on games and results recorded and verified by ICA.
+- Players complete the required qualifying games before applying for an ICA rating.
+- Players submit a rating application through an ICA form after completing those games.
+- A player profile is created and the player can appear in the rankings only after their rating application is approved and an ICA rating is assigned.
+- ICA ratings are based on eligible games and results recorded and verified under ICA procedures.
+- Existing ratings from Chess.com, Lichess, FIDE, or other organisations cannot be imported.
+- Ratings may rise or fall as further eligible results are processed.
 
 ## Planned development
 
-1. Finalise the rating algorithm and qualification requirements.
-2. Add player accounts and profiles.
-3. Build a verified game-result recording workflow.
-4. Calculate and maintain ratings.
-5. Publish the rated-player leaderboard.
+1. Finalise the rating algorithm and exact qualification requirements.
+2. Create the rating application form and review process.
+3. Build the player profile and leaderboard system for approved, rated players.
+4. Build a verified game-result recording workflow.
+5. Calculate and maintain ratings.
 6. Add tournament administration and reporting.
 
 ## Important
