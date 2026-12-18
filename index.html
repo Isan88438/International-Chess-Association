@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101411">
+  <meta name="description" content="The International Chess Association — independent chess records, player ratings and rankings.">
+  <title>International Chess Association</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="ICA home">
+        <span class="brand-mark">ICA</span>
+        <span class="brand-name">INTERNATIONAL<br>CHESS ASSOCIATION</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="home">Overview</button>
+        <button class="nav-link" data-page="rankings">Rankings</button>
+        <button class="nav-link" data-page="players">Players</button>
+        <button class="nav-link" data-page="tournaments">Tournaments</button>
+        <button class="nav-link" data-page="rules">Regulations</button>
+        <button class="nav-link" data-page="about">About ICA</button>
+      </nav>
+      <a class="header-action" href="#players" data-goto="players">Explore players <span>↗</span></a>
+    </header>
+
+    <main>
+      <section class="page active" id="page-home">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="live-dot"></span> INDEPENDENT CHESS RATING ORGANISATION</div>
+            <h1>A clearer measure<br>of <em>chess performance.</em></h1>
+            <p class="hero-description">An independent home for competitive chess records, player ratings and international rankings — built on games played and results verified.</p>
+            <div class="hero-actions">
+              <button class="button button-primary" data-goto="rankings">View rankings <span>→</span></button>
+              <button class="button button-quiet" data-goto="rules">How ratings work</button>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Decorative chess knight illustration">
+            <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+            <div class="art-grid"></div>
+            <div class="knight-symbol">♞</div>
+            <div class="art-caption"><span>ICA</span><span>EST. 2026</span></div>
+          </div>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat"><span class="stat-label">RATED PLAYERS</span><strong>—</strong><span class="stat-note">No ratings published yet</span></div>
+          <div class="stat"><span class="stat-label">GAMES RECORDED</span><strong>—</strong><span class="stat-note">Recording system in development</span></div>
+          <div class="stat"><span class="stat-label">RATING STATUS</span><strong class="stat-word">In development</strong><span class="stat-note">Qualification rules to be finalised</span></div>
+        </div>
+
+        <section class="content-section">
+          <div class="section-heading"><div><div class="eyebrow">THE ICA STANDARD</div><h2>Built around verified play.</h2></div><p>Ratings should represent results earned through chess games, not numbers transferred from another platform.</p></div>
+          <div class="feature-grid">
+            <article class="feature-card"><span class="feature-number">01</span><div class="feature-icon">♟</div><h3>Earn your rating</h3><p>Every player begins unrated. An ICA rating is only issued after the player satisfies the official qualification requirements.</p></article>
+            <article class="feature-card"><span class="feature-number">02</span><div class="feature-icon">⌁</div><h3>Results matter</h3><p>ICA ratings will be calculated from eligible games and verified results recorded within the association.</p></article>
+            <article class="feature-card"><span class="feature-number">03</span><div class="feature-icon">♜</div><h3>One ranking list</h3><p>A transparent international leaderboard will show eligible players and their current ICA ratings.</p></article>
+          </div>
+        </section>
+        <section class="notice-band"><div class="notice-icon">i</div><div><strong>ICA is being established.</strong><p>The website is an early prototype. Player accounts, game verification, rating calculations and official rankings are not active yet.</p></div><button class="text-button" data-goto="about">About the project →</button></section>
+      </section>
+
+      <section class="page" id="page-rankings">
+        <div class="page-intro"><div class="eyebrow">INTERNATIONAL STANDINGS</div><h1>Player rankings</h1><p>The official ICA list will rank players who have completed the association's rating qualification process.</p></div>
+        <div class="toolbar"><div class="segmented"><button class="selected">All players</button><button disabled title="Rating categories are not yet configured">Categories</button></div><span class="muted small">Updated when verified results are processed</span></div>
+        <div class="empty-state"><div class="empty-piece">♞</div><div class="eyebrow">NO OFFICIAL RATINGS YET</div><h2>The rankings are waiting for their first players.</h2><p>No player has an ICA rating yet. Players will appear here only after meeting the official qualification requirements. Unrated players will not be assigned a placeholder score.</p><button class="button button-primary" data-goto="rules">Read the rating principles <span>→</span></button></div>
+      </section>
+
+      <section class="page" id="page-players">
+        <div class="page-intro"><div class="eyebrow">PLAYER DIRECTORY</div><h1>Find a player</h1><p>Search the ICA player directory. Registered player profiles will appear here once accounts are introduced.</p></div>
+        <label class="search-box"><span>⌕</span><input id="playerSearch" type="search" placeholder="Search by player name or ICA ID" disabled><span class="search-hint">COMING SOON</span></label>
+        <div class="empty-state compact"><div class="empty-piece">♙</div><h2>Player profiles are coming soon.</h2><p>The directory will include player identity, rating status, verified game history and rating progress.</p></div>
+      </section>
+
+      <section class="page" id="page-tournaments">
+        <div class="page-intro"><div class="eyebrow">OFFICIAL COMPETITION</div><h1>Tournaments</h1><p>ICA-recognised competitions and their verified results will be listed here.</p></div>
+        <div class="empty-state compact"><div class="empty-piece">♜</div><h2>No tournaments published.</h2><p>Tournament listings and result submission will be introduced in a future development stage.</p></div>
+      </section>
+
+      <section class="page" id="page-rules">
+        <div class="page-intro"><div class="eyebrow">POLICIES & METHODOLOGY</div><h1>Rating principles</h1><p>The principles below describe the direction of the ICA system. Detailed qualification thresholds and the mathematical rating method still need to be formally adopted.</p></div>
+        <div class="rules-list">
+          <article class="rule"><span>01</span><div><h3>No games, no rating</h3><p>A newly registered player has no numerical rating. Their rating is displayed as <b>Unrated</b>, never as zero or an assumed starting score.</p></div><b class="rule-status">FOUNDING PRINCIPLE</b></article>
+          <article class="rule"><span>02</span><div><h3>Qualification comes first</h3><p>Players must complete the ICA's required number and type of games before receiving an official rating. The exact requirements are still to be finalised.</p></div><b class="rule-status pending">TO BE DEFINED</b></article>
+          <article class="rule"><span>03</span><div><h3>ICA-recorded results</h3><p>Ratings will be based on eligible games recorded and verified under ICA procedures.</p></div><b class="rule-status">FOUNDING PRINCIPLE</b></article>
+          <article class="rule"><span>04</span><div><h3>No imported ratings</h3><p>Existing ratings from FIDE, Chess.com, Lichess or other organisations will not be imported. Players establish their ICA rating through ICA-recognised play.</p></div><b class="rule-status">FOUNDING PRINCIPLE</b></article>
+          <article class="rule"><span>05</span><div><h3>Ratings can change</h3><p>After qualification, a player's rating may rise or fall as new eligible results are processed.</p></div><b class="rule-status">FOUNDING PRINCIPLE</b></article>
+        </div>
+        <div class="method-note"><strong>Methodology not yet selected</strong><p>ICA has not yet chosen between Elo, Glicko-2 or a custom calculation. No rating calculations will be presented as official until the method is documented and implemented.</p></div>
+      </section>
+
+      <section class="page" id="page-about">
+        <div class="page-intro"><div class="eyebrow">ABOUT THE ASSOCIATION</div><h1>Independent by design.</h1><p>The International Chess Association (ICA) is a developing independent project focused on chess ratings, player records and rankings.</p></div>
+        <div class="about-layout"><div class="about-emblem">♞<span>ICA</span></div><div class="about-copy"><h2>A rating earned at the board.</h2><p>ICA is being built around a straightforward idea: a rating should be earned through recorded chess results. Players will begin unrated, qualify through eligible games and then receive a rating calculated under published ICA rules.</p><p>ICA is an independent project. It is not affiliated with or endorsed by FIDE, Chess.com or Lichess.</p><div class="about-meta"><div><span>ORGANISATION</span><b>International Chess Association</b></div><div><span>ABBREVIATION</span><b>ICA</b></div><div><span>PROJECT STATUS</span><b>Foundational development</b></div></div></div></div>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="footer-brand" href="#home">ICA <span>INTERNATIONAL CHESS ASSOCIATION</span></a><span>Independent chess project · 2026</span><a href="#rules" data-goto="rules">Rating principles ↗</a></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
