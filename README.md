@@ -18,7 +18,7 @@ The repository currently contains the first static website prototype. It is a fr
 ## Planned development
 
 1. Finalise the rating algorithm and exact qualification requirements.
-2. Create the rating application form and review process.
+2. Finalise the rating application form and review process. The `apply.html` prototype lets applicants complete a form and prepare a PDF for email submission; no application data is uploaded or stored.
 3. Build the player profile and leaderboard system for approved, rated players.
 4. Build a verified game-result recording workflow.
 5. Calculate and maintain ratings.
